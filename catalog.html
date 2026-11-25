@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Каталог книг — Листок</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-light border-bottom">
+    <div class="container d-flex flex-wrap align-items-center">
+      <a class="navbar-brand font-weight-bold d-inline-flex align-items-center" href="index.html">
+        <img src="favicon.svg" alt="" width="24" height="24" class="mr-2" aria-hidden="true">Листок
+      </a>
+      <div class="navbar-nav flex-row flex-wrap ml-auto">
+        <a class="nav-link mr-3" href="index.html">Главная</a>
+        <a class="nav-link active mr-3" href="catalog.html" aria-current="page">Каталог</a>
+        <a class="nav-link" href="add-book.html">Добавить книгу</a>
+      </div>
+      <button class="btn btn-secondary btn-sm ml-3 my-1" type="button" disabled aria-disabled="true">Мой профиль</button>
+    </div>
+  </nav>
+
+  <main class="container py-4 py-md-5">
+    <nav aria-label="Навигационная цепочка">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Каталог</li>
+      </ol>
+    </nav>
+
+    <header class="d-flex flex-wrap align-items-center justify-content-between mb-4">
+      <div class="mr-3 mb-2">
+        <h1>Каталог книг</h1>
+        <p class="text-muted mb-0">Все книги в одном месте. Найдите следующую историю для чтения.</p>
+      </div>
+      <a class="btn btn-primary mb-2" href="add-book.html">＋ Добавить книгу</a>
+    </header>
+
+    <section class="card mb-4" aria-label="Поиск и фильтры каталога">
+      <div class="card-body">
+        <div class="form-row align-items-center">
+          <div class="col-md-4 mb-3 mb-md-0">
+            <input type="search" class="form-control" id="searchInput" aria-label="Поиск по названию или автору" placeholder="⌕ Поиск по названию или автору">
+          </div>
+          <div class="col-md-8">
+            <div class="d-flex flex-wrap align-items-center">
+              <span class="text-muted mr-3 mb-2 mb-md-0">Жанр:</span>
+              <span class="btn btn-outline-secondary btn-sm mr-2 mb-2" aria-current="true">Все жанры</span>
+              <span class="btn btn-outline-secondary btn-sm mr-2 mb-2">Роман</span>
+              <span class="btn btn-outline-secondary btn-sm mr-2 mb-2">Фантастика</span>
+              <span class="btn btn-outline-secondary btn-sm mr-2 mb-2">Нон-фикшн</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <p class="text-muted">Найдено 12 книг</p>
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover">
+        <thead class="thead-light">
+          <tr>
+            <th scope="col">КНИГА И АВТОР</th>
+            <th scope="col">ЖАНР</th>
+            <th scope="col">ГОД</th>
+            <th scope="col">СТАТУС</th>
+            <th scope="col"><span class="sr-only">Действия</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Маленький принц</strong><br><small class="text-muted">Антуан де Сент-Экзюпери</small></td>
+            <td>Классика</td><td>1943</td><td><span class="badge badge-secondary">Прочитана</span></td>
+            <td class="text-center"><span class="book-menu-toggle" aria-hidden="true">•••</span></td>
+          </tr>
+          <tr>
+            <td><strong>Цветы для Элджернона</strong><br><small class="text-muted">Дэниел Киз</small></td>
+            <td>Фантастика</td><td>1966</td><td><span class="badge badge-secondary">Читаю</span></td>
+            <td class="text-center"><span class="book-menu-toggle" aria-hidden="true">•••</span></td>
+          </tr>
+          <tr>
+            <td><strong>Атлант расправил плечи</strong><br><small class="text-muted">Айн Рэнд</small></td>
+            <td>Роман</td><td>1957</td><td><span class="badge badge-secondary">В планах</span></td>
+            <td class="text-center"><span class="book-menu-toggle" aria-hidden="true">•••</span></td>
+          </tr>
+          <tr>
+            <td><strong>Дом, в котором…</strong><br><small class="text-muted">Мариам Петросян</small></td>
+            <td>Современная проза</td><td>2009</td><td><span class="badge badge-secondary">В планах</span></td>
+            <td class="text-center"><span class="book-menu-toggle" aria-hidden="true">•••</span></td>
+          </tr>
+          <tr>
+            <td><strong>Тонкое искусство пофигизма</strong><br><small class="text-muted">Марк Мэнсон</small></td>
+            <td>Нон-фикшн</td><td>2016</td><td><span class="badge badge-secondary">Прочитана</span></td>
+            <td class="text-center"><span class="book-menu-toggle" aria-hidden="true">•••</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="d-flex flex-wrap justify-content-between align-items-center">
+      <p class="text-muted mb-2">Показано 5 из 12 книг</p>
+      <nav aria-label="Страницы каталога">
+        <ul class="pagination pagination-sm mb-2">
+          <li class="page-item active" aria-current="page"><span class="page-link">1</span></li>
+          <li class="page-item"><span class="page-link">2</span></li>
+          <li class="page-item"><span class="page-link">›</span></li>
+        </ul>
+      </nav>
+    </div>
+  </main>
+</body>
+</html>

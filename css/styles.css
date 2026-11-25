@@ -1,0 +1,4 @@
+body { min-height: 100vh; }
+.book-cover { height: 175px; object-fit: cover; }
+.table th, .table td { vertical-align: middle; }
+.book-menu-toggle { display: inline-block; min-width: 2.25rem; font-size: .9rem; letter-spacing: 1px; line-height: 1; padding: .3rem .45rem; color: #6c757d; }
